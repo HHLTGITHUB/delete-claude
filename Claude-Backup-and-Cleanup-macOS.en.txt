@@ -1,0 +1,49 @@
+Claude data export and local cleanup for macOS
+
+Copy this entire prompt into your AI assistant. No edits are needed. Do not run this text as a terminal command.
+
+Please help me in English. First back up my Claude data on this Mac. Then, with my approval, uninstall Claude and clean up files and settings that belong exclusively to Claude for my current user account.
+
+I may be new to this. If you have access to my computer, inspect it and carry out the steps I authorize. If you lack access, tell me where to click and what I should see. Wait for my reply before moving on. Report only what you actually checked or did.
+
+Use what you can detect. If you need more information, ask which of these I’ve used and let me choose more than one — Claude on the web, Claude Desktop, Cowork, Claude Code, extensions, or “I’m not sure.” Skip anything that doesn’t apply. If I only used the website, skip software removal. If I only used local tools without a Claude account, skip the account export.
+
+1. Export and back up my data first
+
+• Start with a read-only inventory using the checklist at the end. Keep me signed in. Do not reset, uninstall or delete anything yet.
+• Prefer an encrypted external drive. If I don’t have one, suggest a private local folder that doesn’t sync to the cloud. Check available space and create a new dated backup folder outside all cleanup paths. Keep accounts and workspaces separate. Export only personal data I’m authorized to keep.
+• In Claude on the web or desktop, go to Settings → Privacy → Export data. Stay signed in. When the email arrives, download every archive promptly. The link expires after 24 hours and may work only once. Extract each archive into its own folder. Requesting an export is only the first step.
+• Look for Export memory under Settings → Your Claude or Memory. If a download isn’t available, help me save the memories I can view. Save important project instructions, original knowledge files, uploads, generated files and Artifacts separately. Save the content behind the links. If I used local Cowork, look for “Export your Cowork data” or “Download task data” and save task outputs separately.
+• Help me save work in progress. Then quit any apps that are still writing to the files we need to back up. Back up local sessions, auto memory, attachments, file history, plans, personal instructions, skills and the plugin list. Save copies of settings with secrets removed, including claude_desktop_config.json and MCP settings. Leave the originals intact.
+• Encrypt the backup, including raw chat history. Exclude credential stores and login tokens. Keep my data local. Never send passwords, verification codes, keys, cookies or private download links into this chat.
+
+2. Verify the backup and stop for my approval
+
+Test every archive, compare file counts and sizes, and compare SHA-256 checksums of the source files and their exact copies where possible. Help me open older and recent chats, important files and settings directly from the backup. Tell me where it is, what’s missing and how to recover my data.
+
+Pause if the email hasn’t arrived, a file is damaged or access is blocked. If something cannot be exported, explain what I could lose and let me decide explicitly whether to proceed without it.
+
+Show me exactly what you plan to remove and what you’ll keep, including the full paths. Wait for me to check the backup and explicitly approve the list. This prompt alone does not authorize deletion. If you are running inside the Claude installation being removed, give me instructions I can follow independently before we close it.
+
+3. After approval, clean up this computer only
+
+Recheck the backup and save any new work. If I have a paid subscription, remind me before signing out that I must cancel it myself if I want to stop renewal. Show me how based on where I subscribed. Never cancel it for me.
+
+Sign out on this computer and close the relevant processes. Remove only the Claude extensions I approved, including any in VS Code or JetBrains. Use the checklist below to uninstall and clean up. Explain browser sync effects first. Limit browser cleanup to approved claude.ai site data and extensions. Never clear the entire browser profile.
+
+Keep my Claude account, cloud chats, memories, backups, personal files and all projects, including everything I built with Claude. Preserve repositories, uncommitted work and project files such as .claude, CLAUDE.md, .mcp.json and .env. Leave shared keys, proxy settings, development tools and other users’ data alone.
+
+Verify each full path and its owner. Never bulk-delete by keyword or follow a link to delete its target. Ask separately about duplicate downloads or extracted copies. Only remove items from the Trash that we placed there during this cleanup and that I approved. Never empty the entire Trash. Ask again before changing a system-wide installation, elevating privileges or touching anything outside the approved list. Leave organization-managed settings alone.
+
+4. Verify the result
+
+Make sure I can still open the backup. Group your findings under “Removed,” “Intentionally kept,” “Failed” and “Unverified.” Tell me what’s left to do. Do not restart the computer automatically or claim the deleted data is unrecoverable. If the backup is on this computer, remind me that it still contains my Claude data.
+
+macOS checklist for the assistant
+
+These are places to inspect. Only remove items on the approved list. Please guide me through the relevant steps without expecting me to find these paths myself.
+
+• Claude Desktop. Look for Claude.app in /Applications and ~/Applications. Verify its source and bundle identifier. Check ~/Library/Application Support/Claude before uninstalling, especially for files stored only in Cowork. After backup and approval, uninstall the matching Homebrew cask if Homebrew installed the app. Otherwise use the app’s own uninstaller if available, or move the app to the Trash in Finder.
+• Claude Code. Check for native, Homebrew, npm and editor installations. Uninstall each approved copy through its original installation method. Check ~/.local/bin/claude, ~/.local/share/claude, ~/.claude and ~/.claude.json, along with any custom CLAUDE_CONFIG_DIR and Claude-specific temporary files. Back up sessions under ~/.claude/projects. Exclude Keychain entries, .credentials.json and other credentials from the backup.
+• Use the verified app identifier to check ~/Library for caches, logs, preferences, saved application state, containers and LaunchAgents. Check Login Items, background items and privacy permissions in System Settings. Inspect Keychain entries and shell files such as ~/.zshrc, ~/.zprofile and ~/.bash_profile. Remove only confirmed Claude-specific entries. Never reset the entire Keychain, privacy permissions, shell configuration or Homebrew installation.
+• If I used the CLI, open a fresh Terminal session and use type -a claude to check for remaining commands. Recheck apps, processes, extensions, login items, Keychain entries and the listed paths. Avoid launching Claude to test, since doing so can recreate local files.

@@ -1,3 +1,5 @@
+**简体中文** · [English](./README.en.md)
+
 ![GOODBYE, CLAUDE. 你的权限已被收回。橙色小机器人胸前挂着打了红叉的工牌，抱着纸箱走出公司的玻璃大门。](./assets/goodbye-claude.png)
 
 # Claude，你被优化了。
